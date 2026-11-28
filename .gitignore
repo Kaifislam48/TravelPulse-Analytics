@@ -1,0 +1,14 @@
+@'
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
+pgpass.conf
+.pgpass
+'@ | Set-Content .gitignore -Encoding ASCII
